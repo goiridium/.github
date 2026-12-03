@@ -1,5 +1,5 @@
-# GoIridium
-The main organization for Iridium
+# goiridium
+The main organization for developing the Iridium project.
 ## Repos
 ### Core
 * [Iridium](https://github.com/goiridium/iridium)
@@ -12,10 +12,9 @@ The main organization for Iridium
 * [Iridium Widget Gallery]()
 
 ## Links
-* [goiridium.dev](https://iridiumgo.dev/)
-* [docs.goiridium.dev](https://docs.iridiumgo.dev/)
-* [demo.goiridium.dev](https://demo.iridiumgo.dev/)
+* [goiridium.dev](https://goiridium.dev/)
+* [docs.goiridium.dev](https://docs.goiridium.dev/)
+* [demo.goiridium.dev](https://demo.goiridium.dev/)
 
 ### Other
 * [Creator's blog](https://sosick.ca)
-* [Iridium_forge](https://github.com/goiridium/iridium_forge)
